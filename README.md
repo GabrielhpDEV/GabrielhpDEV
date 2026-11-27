@@ -1,11 +1,11 @@
 
-### Olá! Eu sou o Gabriel H Pacheco.
+### Olá, Seja bem-vindo ao meu portfólio!
 
+Cursos
 - Desenvolvedor Full Stack Python pela EBAC - Em andamento
 - Introdução à Programação pela EBAC 
 - Data Science pela Coursera
 - Analise e Desenvolvimento de Sistemas pela IENH - Em andamento
-- Idiomas: Português/Inglês
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/gabriepachecobjj)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-herberts-pacheco-114501342/)
